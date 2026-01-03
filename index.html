@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="flappybird.png">
+</head>
+<body>
+    <main class="calculator">
+        <input id="screen" readonly>
+        <div class="button-class">
+            <button id="button-AC" onclick="clearDisplay()">AC</button>
+            <button id="button-percentage" onclick="setOperation('%')">%</button>
+            <button id="button-back" onclick="deleteLast()">⩤</button>
+            <button id="button-division" onclick="setOperation('/')">÷</button>
+            <button id="button-7" onclick="appendNumber('7')">7</button>
+            <button id="button-8" onclick="appendNumber('8')">8</button>
+            <button id="button-9" onclick="appendNumber('9')">9</button>
+            <button id="button-multiply" onclick="setOperation('*')">⨯</button>
+            <button id="button-4" onclick="appendNumber('4')">4</button>
+            <button id="button-5" onclick="appendNumber('5')">5</button>
+            <button id="button-6" onclick="appendNumber('6')">6</button>
+            <button id="button-minus"onclick="setOperation('-')">-</button>
+            <button id="button-1" onclick="appendNumber('1')">1</button>
+            <button id="button-2" onclick="appendNumber('2')">2</button>
+            <button id="button-3" onclick="appendNumber('3')">3</button>
+            <button id="button-plus"onclick="setOperation('+')">+</button>
+            <button id="button-00" onclick="appendNumber('00')">00</button>
+            <button id="button-0" onclick="appendNumber('0')">0</button>
+            <button id="button-dot"onclick="appendDot()">.</button>
+            <button id="button-equal" onclick="calculate()">=</button>
+        </div>
+    </main>
+
+    <script src="index.js" defer></script>
+</body>
+</html>

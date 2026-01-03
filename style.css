@@ -1,0 +1,112 @@
+body{
+    font-family: arial;
+    background-color:hsla(0, 1%, 34%, 0.426);
+    margin:0px;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+main{
+    background-color: black;
+    border-radius:30px;
+    border:none; 
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+main:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    transition: 0.8s;
+}
+.calculator{
+    box-sizing: border-box;
+    padding:0px;
+    width:300px;
+    height:530px;
+}
+#screen{
+    width:100%;
+    height:170px;
+    color:white;
+    background-color: black;
+    border:none;
+    border-radius:30px;
+    font-size:45px;
+    box-sizing: border-box;
+    text-align:right;
+    padding-bottom:0px;
+    padding-top:80px;
+    padding-right:20px;
+    padding-left:16px;
+}
+/*over flow of the screen*/
+#screen {
+    overflow-x:auto;
+    white-space:nowrap;
+    text-align:right;
+}
+#screen:focus{
+    outline:none
+}
+button{
+    font-size:20px;
+    width:60px;
+    height: 60px;
+    margin:0px;
+    border:none;
+    border-radius:100%;
+    background-color: rgba(31, 29, 29, 0.973);
+    color:white;
+    cursor: pointer;
+}
+.button-class{
+    display:grid;
+    grid-template-columns: repeat(4,60px);
+    gap:10px;
+    justify-content: center;
+}
+#button-AC{
+    background-color: rgb(46, 46, 46);
+    color:white;
+}
+#button-percentage{
+    background-color: rgb(46, 46, 46);
+    color:white;
+}
+#button-back{
+    background-color: rgb(46, 46, 46);
+    color:white;
+}
+#button-division{
+    font-size:30px;
+    background-color: rgb(46, 46, 46);
+    color:white;
+}
+#button-multiply{
+    font-size:30px;
+    background-color: rgb(46, 46, 46);
+    color:white;
+}#button-minus{
+    font-size:30px;
+    background-color: rgb(46, 46, 46);
+    color:white;
+}#button-plus{
+    font-size:30px;
+    background-color: rgb(46, 46, 46);
+    color:white;
+}
+#button-equal{
+    opacity:100%;
+    font-size:30px;
+    background-color:orangered;
+    color:white;
+}
+#button-equal:hover{
+    opacity:90%;
+}
+
+button:hover{
+    opacity: 50%;
+}
+
